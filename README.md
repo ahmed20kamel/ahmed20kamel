@@ -27,8 +27,8 @@ Arabic/English (RTL) support built in from the start.
 | [ERP Management System](https://github.com/Norka-Solution/erp-management-system) | Enterprise ERP — procurement, inventory, suppliers, purchase orders, quotations, real-time updates | Django Channels · Next.js 16 |
 | [Client App (CRM)](https://github.com/Norka-Solution/client-app) | Full-stack CRM with scope-based access, audit logging, soft delete and CSV reporting | Next.js 14 · Prisma · PostgreSQL |
 | [Task Management System](https://github.com/Norka-Solution/task-management-system) | Role-based task platform with team management and multi-criteria evaluations | Django REST · React 18 |
-| [ERB Al Yafour](https://github.com/ahmed20kamel/ERB_Alyafour) | Construction ERP backend — pre-tender, suppliers, approvals, real-time notifications | Django · WebSockets |
-| [Norka Invoice](https://github.com/Norka-Solution/Norka_Invoice) | Invoice generation and management platform with PDF templates | Django REST · React |
+| [Norka Invoice](https://github.com/Norka-Solution/Norka_Invoice) | Invoice generation and management — contracts, payments, recurring billing, bilingual PDFs | Django REST · React |
+| [ZHH Group Holding](https://github.com/Norka-Solution/ZHH-WEBSITE-live) | Corporate website with an interactive global presence map | Next.js 16 · React 19 |
 | [Norka Solution](https://github.com/Norka-Solution/Norka-Soulotion) | Company site — bilingual EN/AR with RTL, Sanity CMS, AI assistant | Next.js 16 · TypeScript |
 
 ---
